@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth dark-theme">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Muhammad Taimoor - eBay Account Manager, Store Scaling Specialist, and E-Commerce Operations Expert for US and UK eBay stores." />
+  <meta name="theme-color" content="#0b1120" />
+  <title>Muhammad Taimoor - eBay Account Manager &amp; E-Commerce Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          colors: {
+            obsidian: '#0B1120',
+            slateDeep: '#111827',
+            electric: '#2563EB',
+            skyAccent: '#38BDF8',
+            emeraldPulse: '#10B981'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-hero: #0B1120;
+      --grid-color: rgba(148, 163, 184, 0.08);
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0B1120;
+      color: #F1F5F9;
+      overflow-x: hidden;
+    }
+    .hero-mesh {
+      background-color: var(--bg-hero);
+      background-image:
+        radial-gradient(at 85% 15%, rgba(56, 189, 248, 0.16) 0px, transparent 48%),
+        radial-gradient(at 15% 85%, rgba(37, 99, 235, 0.15) 0px, transparent 50%),
+        linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38BDF8 0%, #60A5FA 50%, #34D399 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .portrait-img {
+      filter: grayscale(100%) contrast(1.06);
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+    }
+    .portrait-img:hover {
+      filter: grayscale(100%) contrast(1.12);
+      transform: scale(1.02);
+    }
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, #38BDF8, #2563EB, #10B981);
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background: #38BDF8;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .panel-fade {
+      transition: opacity 0.24s ease, transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .panel-fade.is-swapping {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    #lightbox, #videoModal {
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    #lightbox.lb-open, #videoModal.lb-open {
+      opacity: 1;
+    }
+    #lightbox .lb-dialog, #videoModal .lb-dialog {
+      transform: scale(0.96) translateY(8px);
+      transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #lightbox.lb-open .lb-dialog, #videoModal.lb-open .lb-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .card-hover {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 36px -14px rgba(2, 6, 23, 0.65);
+      border-color: #38BDF8;
+    }
+    .shot-thumb img {
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .shot-card:hover .shot-thumb img {
+      transform: scale(1.03);
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: #2563EB;
+      color: #FFFFFF;
+      border-color: #2563EB;
+      box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.45);
+    }
+    .filter-btn[aria-pressed="true"],
+    .speed-btn[aria-pressed="true"] {
+      background-color: #2563EB;
+      color: #FFFFFF;
+      border-color: #2563EB;
+    }
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55); }
+      50% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
+    }
+    .status-dot {
+      animation: pulseDot 2.4s infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .status-dot { animation: none; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white bg-obsidian text-slate-100">
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-obsidian/90 backdrop-blur-xl text-slate-200">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="inline-flex items-baseline font-display font-extrabold text-xl tracking-tight text-white" aria-label="Muhammad Taimoor Home">
+        TAIMOOR<span class="text-skyAccent">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300" aria-label="Primary">
+        <a href="#videos" class="nav-link hover:text-white transition-colors">Video Proof</a>
+        <a href="#showcase" class="nav-link hover:text-white transition-colors">Dashboards</a>
+        <a href="#expertise" class="nav-link hover:text-white transition-colors">Services</a>
+        <a href="#process" class="nav-link hover:text-white transition-colors">Workflow</a>
+        <a href="#highlights" class="nav-link hover:text-white transition-colors">Highlights</a>
+        <a href="https://www.upwork.com/freelancers/~01d466561455a37850" target="_blank" rel="noopener" class="nav-link hover:text-white transition-colors">Upwork</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-colors">Contact Me</a>
+      </nav>
+      <button id="menuBtn" type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800" aria-label="Toggle menu" aria-expanded="false">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t border-slate-800 bg-obsidian px-5 py-4 space-y-2 text-sm font-medium">
+      <a href="#videos" class="block py-2 text-slate-300 hover:text-white">Video Proof</a>
+      <a href="#showcase" class="block py-2 text-slate-300 hover:text-white">Dashboards</a>
+      <a href="#expertise" class="block py-2 text-slate-300 hover:text-white">Services</a>
+      <a href="#process" class="block py-2 text-slate-300 hover:text-white">Workflow</a>
+      <a href="#highlights" class="block py-2 text-slate-300 hover:text-white">Highlights</a>
+      <a href="https://www.upwork.com/freelancers/~01d466561455a37850" target="_blank" rel="noopener" class="block py-2 text-skyAccent hover:text-white">Upwork Profile</a>
+      <a href="#contact" class="block mt-2 text-center py-2.5 rounded-lg bg-blue-600 text-white font-semibold">Contact Me</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Bleed Split-Screen Hero -->
+    <section id="home" class="hero-mesh text-white relative overflow-hidden border-b border-slate-800/80">
+      <div class="grid lg:grid-cols-12 min-h-[580px] lg:min-h-[660px]">
+        <!-- Left: Monochrome Editorial Portrait -->
+        <div class="lg:col-span-5 relative overflow-hidden bg-obsidian min-h-[400px] sm:min-h-[480px] lg:min-h-full reveal visible">
+          <img
+            src="assets/images/taimoor-portrait.jpg"
+            alt="Muhammad Taimoor - eBay Account Manager and E-Commerce Specialist"
+            class="portrait-img w-full h-full object-cover object-[50%_18%]"
+          />
+          <div class="pointer-events-none absolute inset-y-0 right-0 w-24 hidden lg:block bg-gradient-to-l from-[#0B1120] to-transparent"></div>
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 lg:hidden bg-gradient-to-t from-[#0B1120] to-transparent"></div>
+        </div>
+
+        <!-- Right: Editorial Typography, Verified Metrics & Actions -->
+        <div class="lg:col-span-7 flex items-center px-6 py-12 sm:px-10 lg:px-14 xl:px-16 reveal visible">
+          <div class="max-w-xl">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 text-xs font-mono uppercase tracking-wider text-sky-300 mb-6">
+              <span class="w-2 h-2 rounded-full bg-emeraldPulse status-dot"></span>
+              Available · US &amp; UK eBay Store Management
+            </div>
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl xl:text-6xl leading-[1.06] tracking-tight text-white">
+              Scaling eBay stores with <span class="gradient-text">verified sales &amp; clean health.</span>
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
+              I'm <strong class="text-white font-semibold">Muhammad Taimoor</strong>, an eBay Account Manager and E-Commerce Operations Specialist. I help US and UK sellers build consistent monthly revenue, optimize listings for Cassini search, manage high-volume fulfillment, and protect Top-Rated Seller metrics.
+            </p>
+
+            <!-- Verified Metrics Strip from Live Seller Hub Videos & Screenshots -->
+            <div class="grid grid-cols-3 gap-6 mt-7 pt-6 border-t border-slate-800 max-w-md">
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">$117.2K</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">Peak 90-Day Sales</div>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">+285.1%</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">31-Day Growth</div>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-skyAccent">0.00%</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">Defect Rate</div>
+              </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#videos" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-lg shadow-blue-600/25">
+                Watch Live Video Proof
+                <i data-lucide="play" class="w-4 h-4"></i>
+              </a>
+              <a href="https://www.upwork.com/freelancers/~01d466561455a37850" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-all">
+                <i data-lucide="briefcase" class="w-4 h-4"></i>
+                Hire on Upwork
+              </a>
+              <a href="https://wa.me/923704307108" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4 text-emeraldPulse"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Silent Video Proof Section (Audio Stripped Completely, Fast Preview & Instant Full View) -->
+    <section id="videos" class="py-16 sm:py-20 bg-obsidian text-white border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono font-semibold uppercase tracking-widest text-emerald-400">Live Refresh Recordings · Silent Proof</span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+              Unedited Seller Hub video walkthroughs.
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-400">Live page refreshes and metric checks across US and UK accounts. All clips have zero audio and load instantly for quick viewing.</p>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">
+            <i data-lucide="volume-x" class="w-3.5 h-3.5 text-skyAccent"></i>
+            Always Muted · Fast-Load Clips
+          </div>
+        </div>
+
+        <div class="mt-9 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Video 1: $117,218.96 US Top Rated -->
+          <article class="group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-vid="vid3" class="vid-btn relative block w-full h-56 overflow-hidden bg-slate-950 border-b border-slate-800 text-left">
+                <video
+                  class="w-full h-full object-cover"
+                  src="assets/videos/ebay-vid-3-us-117k.mp4"
+                  poster="assets/images/ebay-vid-3-poster.jpg"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2 py-0.5 rounded-md bg-slate-950/85 border border-slate-700 text-[10px] font-mono text-emerald-400 font-semibold">0:06 · Silent</span>
+                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-600/95 text-[11px] font-semibold text-white shadow-lg">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Quick View
+                </span>
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Top-Rated</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">$117,218.96</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$117.2K (90d) Top-Rated US</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">$34,671 (31d), $8,241 (7d), 0.00% defects, 96.31% on-time validated tracking.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-vid="vid3" class="vid-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i> Watch Full Clip
+              </button>
+            </div>
+          </article>
+
+          <!-- Video 2: GBP 21,005.26 in 7 Days (Live Refresh) -->
+          <article class="group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-vid="vid1" class="vid-btn relative block w-full h-56 overflow-hidden bg-slate-950 border-b border-slate-800 text-left">
+                <video
+                  class="w-full h-full object-cover"
+                  src="assets/videos/ebay-vid-1-gbp21k-7d.mp4"
+                  poster="assets/images/ebay-vid-1-poster.jpg"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2 py-0.5 rounded-md bg-slate-950/85 border border-slate-700 text-[10px] font-mono text-emerald-400 font-semibold">0:17 · Live Refresh</span>
+                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-600/95 text-[11px] font-semibold text-white shadow-lg">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Quick View
+                </span>
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Region · 7-Day Sprint</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">10.99 ROAS</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">GBP 21,005 in 7 Days</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Live browser refresh: 279 orders, GBP 2,673 today, 0.00% defects, 0.00% late rate.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-vid="vid1" class="vid-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i> Watch Full Clip
+              </button>
+            </div>
+          </article>
+
+          <!-- Video 3: +118.7% & 11.40 ROAS -->
+          <article class="group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-vid="vid4" class="vid-btn relative block w-full h-56 overflow-hidden bg-slate-950 border-b border-slate-800 text-left">
+                <video
+                  class="w-full h-full object-cover"
+                  src="assets/videos/ebay-vid-4-roas-11x.mp4"
+                  poster="assets/images/ebay-vid-4-poster.jpg"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2 py-0.5 rounded-md bg-slate-950/85 border border-slate-700 text-[10px] font-mono text-emerald-400 font-semibold">0:08 · Silent</span>
+                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-600/95 text-[11px] font-semibold text-white shadow-lg">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Quick View
+                </span>
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">US Ads &amp; Scaling</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">11.40 ROAS</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">+118.7% Lift &amp; 11.4x ROAS</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">$6,420 (31d), $1,224 ad sales (+409.9%), 64 positive / 0 negative 30-day feedback.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-vid="vid4" class="vid-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i> Watch Full Clip
+              </button>
+            </div>
+          </article>
+
+          <!-- Video 4: UK Top-Rated +285.1% -->
+          <article class="group rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-400/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-vid="vid2" class="vid-btn relative block w-full h-56 overflow-hidden bg-slate-950 border-b border-slate-800 text-left">
+                <video
+                  class="w-full h-full object-cover"
+                  src="assets/videos/ebay-vid-2-uk-285pct.mp4"
+                  poster="assets/images/ebay-vid-2-poster.jpg"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2 py-0.5 rounded-md bg-slate-950/85 border border-slate-700 text-[10px] font-mono text-amber-300 font-semibold">0:06 · Silent</span>
+                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-600/95 text-[11px] font-semibold text-white shadow-lg">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Quick View
+                </span>
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-amber-400">UK Top-Rated</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+285.1%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">UK Top-Rated (+285.1%)</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">£1,688 (31d), £3,187 (90d), 6.06 ROAS (+70.5%), and 0.00% late delivery rate.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-vid="vid2" class="vid-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-amber-600 hover:bg-amber-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i> Watch Full Clip
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified eBay Seller Hub Proof & Visual Showcase -->
+    <section id="showcase" class="py-16 sm:py-20 bg-slate-950 text-white border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono font-semibold uppercase tracking-widest text-sky-400">Verified Seller Hub Dashboards</span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+              Real eBay dashboards, revenue growth &amp; Top-Rated health.
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-400">Click any dashboard card to inspect the full-resolution Seller Hub screenshot with zoom.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter eBay proof">
+            <button type="button" data-sfilter="all" aria-pressed="true" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">All (8)</button>
+            <button type="button" data-sfilter="volume" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">High-Volume US</button>
+            <button type="button" data-sfilter="growth" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">Rapid Growth</button>
+            <button type="button" data-sfilter="health" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">UK Top-Rated</button>
+          </div>
+        </div>
+
+        <div id="showcaseGrid" class="mt-9 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- 1. $91,974.32 (90 Days) -->
+          <article data-scategory="volume" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof7" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-7-apr-91k.jpg" alt="eBay Seller Hub showing $91,974.32 in 90-day sales" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Store · 90 Days</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">$91,974.32</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$91.9K Quarter Volume</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Mar 30 to Apr 29: $26,615.76 (31d), $4,549.91 (7d), and $91,974.32 across 90 days.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof7" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. $86,927.45 (90 Days + 2,798 Orders) -->
+          <article data-scategory="volume" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof3" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-3-aug-86k.jpg" alt="eBay Seller Hub showing $86,927.45 in 90-day sales and 2,798 shipped orders" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Store · Fulfillment</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+22.1%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$86.9K &amp; 2,798 Shipped</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Jul 25 to Aug 24: $30,933.70 (31d), $10,246.64 (7d), $1,823.39 today, 0 cancellations.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof3" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. $33,111.03 (+139.3% 31d) -->
+          <article data-scategory="growth" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof2" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-2-sep-33k.jpg" alt="eBay Seller Hub showing $33,111.03 in 31-day sales with 139.3% growth" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">US Store · Growth</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+139.3%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$33.1K in 31 Days</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Aug 12 to Sep 9: $33,111.03 (31d), $8,882.01 (7d), and $56,305.62 over 90 days.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof2" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. $73,596.08 (90 Days, +58.1%) -->
+          <article data-scategory="volume" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof8" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-8-oct-73k.jpg" alt="eBay Seller Hub showing $73,596.08 in 90-day sales and 58.1% growth" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Store · Q4 Ramp</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+58.1%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$73.5K &amp; $31.7K (31d)</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Oct 18 to Oct 24: $31,754.76 (31d), $8,145.64 (7d), and $1,184.33 daily velocity.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof8" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. $26,007.22 (+173.2% Growth) -->
+          <article data-scategory="growth" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof4" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-4-nov-173pct.jpg" alt="eBay Seller Hub showing $26,007.22 in 31-day sales with 173.2% growth" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">US Store · Q4 Surge</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+173.2%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">+173.2% Q4 Breakout</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Nov 2 to Dec 2: $26,007.22 (31d), $12,685.04 (7d), $1,905.58 today, $38,206.22 (90d).</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof4" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. $24,290.62 (+43.3% 31d) -->
+          <article data-scategory="volume" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof1" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-1-aug-24k.jpg" alt="eBay Seller Hub showing $24,290.62 in 31-day sales and 0 cancellations" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">US Store · Clean Ops</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+43.3%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$43.7K &amp; Zero Cancels</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Aug 1 to Aug 31: $24,290.62 (31d), $7,041.75 (7d), $43,738.57 (90d), 0 cancellations.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof1" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. $14,151.16 (+109.9% Growth) -->
+          <article data-scategory="growth" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof6" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-6-nov-109pct.jpg" alt="eBay Seller Hub showing $14,151.16 in 31-day sales with 109.9% growth" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">US Store · Scaling</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">+109.9%</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">$14.1K &amp; +109.9% Lift</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Nov 2 to Dec 2: Doubled 31-day velocity to $14,151.16 with $21,412.06 over 90 days.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof6" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Dashboard
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. UK Top-Rated Seller (0.00% Defects) -->
+          <article data-scategory="health" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-400/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="proof5" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-white border-b border-slate-800 block text-left">
+                <img src="assets/images/ebay-proof-5-uk-toprated.jpg" alt="eBay UK Seller Hub showing Top-rated Seller level with 0.00% defect rate" class="w-full h-full object-cover object-bottom" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-amber-400">UK Region · Health</span>
+                  <span class="text-[10px] font-mono text-emerald-400 font-semibold">Top-Rated</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">UK Top-Rated Seller</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">0.00% defects, 0.00% late delivery, 0.00% unresolved cases, +28.9% 31-day growth.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="proof5" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-amber-600 hover:bg-amber-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Inspect Health Proof
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core eBay Services Section -->
+    <section id="expertise" class="py-16 sm:py-20 bg-obsidian border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-skyAccent">Core Services</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+            End-to-end eBay store management.
+          </h2>
+          <p class="mt-2.5 text-slate-400">Built for US and UK sellers who want steady revenue without risking account health.</p>
+        </div>
+
+        <div class="mt-9 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">01 / RESEARCH</span>
+              <i data-lucide="search" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">Product Hunting &amp; Margin Analysis</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Data-backed product research using Terapeak and competitor sell-through analysis to identify profitable, fast-moving SKUs.</p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">02 / CASSINI SEO</span>
+              <i data-lucide="trending-up" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">Listing Optimization &amp; Copy</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Keyword-rich titles, complete item specifics, clean pricing tiers, and conversion-focused product descriptions that rank in eBay search.</p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">03 / SCALING</span>
+              <i data-lucide="bar-chart-3" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">Promoted Listings &amp; ROAS Growth</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Disciplined ad rate management delivering 6x to 11.4x ROAS, seasonal Q4 inventory planning, and rapid 30-day revenue lifts.</p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">04 / FULFILLMENT</span>
+              <i data-lucide="package-check" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">High-Volume Order Operations</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Daily order processing, timely tracking uploads, inventory syncing, and zero-cancellation discipline across hundreds of weekly orders.</p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">05 / COMPLIANCE</span>
+              <i data-lucide="shield-check" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">Account Health &amp; Top-Rated Status</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Proactive buyer messaging, returns/replacement handling, and strict SLA monitoring to protect 0.00% defect and late-delivery metrics.</p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-skyAccent">06 / MULTI-MARKET</span>
+              <i data-lucide="globe" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-white">US &amp; UK Store Management</h3>
+            <p class="mt-1.5 text-sm text-slate-300">Full A-to-Z remote operations across both eBay.com (US) and eBay.co.uk (UK), complete with clear weekly performance reporting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Step Workflow -->
+    <section id="process" class="py-16 sm:py-20 bg-slate-900/70 border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-skyAccent">How I Scale Stores</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+            My 4-step eBay growth workflow.
+          </h2>
+        </div>
+
+        <div class="mt-7 flex flex-wrap gap-2.5 reveal" role="tablist" aria-label="eBay growth workflow steps">
+          <button type="button" role="tab" aria-selected="true" data-step="0" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-slate-200 font-semibold text-sm transition-all">01. Audit &amp; Product Research</button>
+          <button type="button" role="tab" aria-selected="false" data-step="1" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-slate-200 font-semibold text-sm transition-all">02. Cassini Listing SEO</button>
+          <button type="button" role="tab" aria-selected="false" data-step="2" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-slate-200 font-semibold text-sm transition-all">03. Scaling &amp; Promoted Ads</button>
+          <button type="button" role="tab" aria-selected="false" data-step="3" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-slate-200 font-semibold text-sm transition-all">04. Fulfillment &amp; Health</button>
+        </div>
+
+        <div id="processPanel" class="panel-fade mt-5 rounded-3xl bg-slate-950 border border-slate-800 text-white p-7 sm:p-9 grid md:grid-cols-12 gap-7 items-center reveal"></div>
+      </div>
+    </section>
+
+    <!-- Verified Performance Highlights -->
+    <section id="highlights" class="py-16 sm:py-20 bg-obsidian border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-skyAccent">Track Record</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+            What the Seller Hub numbers prove.
+          </h2>
+        </div>
+
+        <div class="mt-9 grid md:grid-cols-3 gap-5">
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-blue-500/15 text-sky-300 border border-blue-500/30">US High-Volume Stores</span>
+            <h3 class="mt-4 font-display font-bold text-xl text-white">Up to $117.2K (90-Day Sales)</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Managed multiple active US storefronts reaching $34,671 in 31-day sales, $117,218.96 in 90-day revenue, and GBP 21,005 in a single 7-day sprint.
+            </p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Profitable Ad Efficiency</span>
+            <h3 class="mt-4 font-display font-bold text-xl text-white">Up to 11.40 ROAS &amp; +285% Lift</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Delivered verified period-over-period lifts (+109.9%, +118.7%, +139.3%, +173.2%, and +285.1%) paired with 6.06x to 11.40x Promoted Listings ROAS.
+            </p>
+          </article>
+
+          <article class="bg-slateDeep rounded-2xl p-6 border border-slate-800 card-hover reveal">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-amber-500/15 text-amber-300 border border-amber-500/30">Zero-Defect Account Health</span>
+            <h3 class="mt-4 font-display font-bold text-xl text-white">Top-Rated Seller Discipline</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Maintained Top-Rated Seller standing across US and UK accounts with 0.00% transaction defects, 0.00% late deliveries, and 96.31%+ validated on-time tracking.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & Platforms -->
+    <section id="tools" class="py-16 sm:py-20 bg-slate-900/70 border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 reveal">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-skyAccent">Tools &amp; Platforms</span>
+        <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">My daily eBay stack.</h2>
+        <div class="mt-6 flex flex-wrap gap-2.5">
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">eBay Seller Hub (US &amp; UK)</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">Terapeak Product Research</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">ZIK Analytics</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">eBay Cassini SEO</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">Promoted Listings (ROAS)</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">AutoDS &amp; Inventory Sync</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">Order &amp; Tracking Ops</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">Returns &amp; Case Resolution</span>
+          <span class="px-4 py-2.5 rounded-xl bg-slateDeep border border-slate-700 text-sm font-medium text-slate-200">Google Sheets Margin Modeling</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hero-mesh text-white py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 reveal">
+        <div class="max-w-2xl">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-sky-300">Let's Talk</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-white">
+            Ready to scale your eBay store safely?
+          </h2>
+          <p class="mt-4 text-slate-300 text-base sm:text-lg leading-relaxed">
+            Available for full-time remote eBay account management, store scaling retainers, and Upwork contracts for US and UK sellers.
+          </p>
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="mailto:mmtaimoor1213@gmail.com" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-obsidian hover:bg-sky-50 font-bold text-sm transition-all">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email Me Directly
+            </a>
+            <button id="copyEmailBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition-all">
+              <i data-lucide="copy" class="w-4 h-4 text-skyAccent"></i>
+              Copy mmtaimoor1213@gmail.com
+            </button>
+          </div>
+          <div class="mt-7 flex flex-wrap items-center gap-6 text-sm text-slate-300">
+            <a href="https://www.upwork.com/freelancers/~01d466561455a37850" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+              Upwork Profile <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/923704307108" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+              WhatsApp (+92 370 4307108) <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-400 py-6 border-t border-slate-800/80 text-xs">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 flex flex-wrap items-center justify-between gap-3">
+      <span>&copy; 2027 Muhammad Taimoor. All rights reserved</span>
+      <span class="font-mono">eBay Account Management · US &amp; UK Stores · Top-Rated Ops</span>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Image Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/92 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-dialog bg-slate-900 border border-slate-700 rounded-2xl max-w-4xl w-full h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="shrink-0 flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-slate-800 bg-slate-900">
+        <div>
+          <h3 id="lbTitle" class="font-display font-bold text-white text-base">Seller Hub Proof</h3>
+          <p id="lbSub" class="text-xs text-slate-400 mt-0.5"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="lbZoomBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors">
+            <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-skyAccent"></i>
+            <span id="lbZoomLabel">Full Size</span>
+          </button>
+          <button id="lbClose" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" aria-label="Close preview">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+      <div id="lbScroll" class="flex-1 min-h-0 overflow-y-auto overflow-x-auto p-4 sm:p-6 bg-slate-950">
+        <img id="lbImg" src="" alt="Full eBay Seller Hub proof" class="block mx-auto w-full max-w-2xl h-auto rounded-xl shadow-2xl border border-slate-800 bg-white" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Fast Silent Video Lightbox Modal (Zero Audio + Speed Controls) -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/92 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="vmTitle">
+    <div class="lb-dialog bg-slate-900 border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="shrink-0 flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-slate-800 bg-slate-900">
+        <div>
+          <h3 id="vmTitle" class="font-display font-bold text-white text-base">Live Video Proof</h3>
+          <p id="vmSub" class="text-xs text-slate-400 mt-0.5"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="inline-flex items-center gap-1" role="group" aria-label="Playback speed">
+            <button type="button" data-speed="1" aria-pressed="true" class="speed-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800 text-[11px] font-mono text-slate-200 transition-colors">1x</button>
+            <button type="button" data-speed="1.5" aria-pressed="false" class="speed-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800 text-[11px] font-mono text-slate-200 transition-colors">1.5x</button>
+            <button type="button" data-speed="2" aria-pressed="false" class="speed-btn px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800 text-[11px] font-mono text-slate-200 transition-colors">2x</button>
+          </div>
+          <button id="vmClose" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" aria-label="Close video">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+      <div class="flex-1 min-h-0 flex items-center justify-center p-4 bg-slate-950 overflow-hidden">
+        <video
+          id="vmPlayer"
+          class="max-h-[74vh] max-w-full rounded-xl border border-slate-800 bg-black shadow-2xl"
+          controls
+          controlsList="nodownload"
+          muted
+          autoplay
+          loop
+          playsinline
+        ></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm font-medium shadow-2xl">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emeraldPulse shrink-0"></i>
+    <span id="toastMsg">Copied to clipboard</span>
+  </div>
+
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // Scroll Progress Bar
+    const scrollProgress = document.getElementById('scrollProgress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const denom = h.scrollHeight - h.clientHeight;
+      const pct = denom > 0 ? (h.scrollTop / denom) * 100 : 0;
+      scrollProgress.style.width = pct + '%';
+    }, { passive: true });
+
+    // Reveal on Scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      revealEls.forEach(el => io.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    // Mobile Menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileNav.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Toast Helper
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    let toastTimer = null;
+    function showToast(message) {
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // Copy Email
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      const email = 'mmtaimoor1213@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast('Copied mmtaimoor1213@gmail.com');
+        }).catch(() => fallbackCopy(email));
+      } else {
+        fallbackCopy(email);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied mmtaimoor1213@gmail.com');
+      } catch (e) {
+        showToast('Email: mmtaimoor1213@gmail.com');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Showcase Category Filter
+    const sFilterBtns = document.querySelectorAll('.filter-btn');
+    const shotCards = document.querySelectorAll('.shot-card');
+    sFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.sfilter;
+        sFilterBtns.forEach(b => b.setAttribute('aria-pressed', 'false'));
+        btn.setAttribute('aria-pressed', 'true');
+        shotCards.forEach(card => {
+          const match = filter === 'all' || card.dataset.scategory === filter;
+          card.style.display = match ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Interactive 4-Step Workflow
+    const steps = [
+      {
+        num: '01 / AUDIT & RESEARCH',
+        title: 'Find high-velocity products before listing a single SKU.',
+        desc: 'I audit existing store metrics, category limits, and competitor sell-through rates in Terapeak and ZIK Analytics so every listing targets verified buyer demand with clean net margins after eBay fees and shipping.',
+        bullets: [
+          'Competitor sell-through and price-band benchmarking',
+          'Exact net profit and fee-margin modeling before launch',
+          'Supplier reliability and dispatch-speed verification'
+        ]
+      },
+      {
+        num: '02 / CASSINI LISTING SEO',
+        title: 'Build listings engineered for eBay Cassini search and clicks.',
+        desc: 'Every product gets a clean, buyer-focused title packed with high-intent search terms, complete item specifics so filters never hide your item, crisp gallery ordering, and clear shipping/return policies.',
+        bullets: [
+          '80-character title structure built on real buyer queries',
+          '100% completed item specifics and category alignment',
+          'Clear, scannable mobile-first descriptions that reduce returns'
+        ]
+      },
+      {
+        num: '03 / SCALING & PROMOTED ADS',
+        title: 'Compound daily sales velocity without burning ad margin.',
+        desc: 'Once listings index and convert, I layer Promoted Listings, volume pricing, and seasonal Q4 restocking to lift 31-day revenue while keeping ROAS strong (6x to 11.4x verified).',
+        bullets: [
+          'Controlled Promoted Listings rate testing by SKU margin',
+          'Daily sales pacing and conversion-rate tracking in Seller Hub',
+          'Catalog expansion around proven best-selling categories'
+        ]
+      },
+      {
+        num: '04 / FULFILLMENT & HEALTH',
+        title: 'Protect Top-Rated Seller status every single day.',
+        desc: 'High sales mean nothing if account health slips. I manage daily order processing, tracking uploads, buyer questions, and return requests promptly to protect 0.00% defect and late-delivery rates.',
+        bullets: [
+          'Same-day order processing and verified tracking uploads',
+          'Fast, polite buyer support to prevent escalated cases',
+          'Strict zero-cancellation and on-time delivery discipline'
+        ]
+      }
+    ];
+
+    const processPanel = document.getElementById('processPanel');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+
+    function renderStep(idx) {
+      const s = steps[idx];
+      if (!s) return;
+      processPanel.classList.add('is-swapping');
+      setTimeout(() => {
+        processPanel.innerHTML = `
+          <div class="md:col-span-7">
+            <span class="text-xs font-mono uppercase tracking-widest text-skyAccent">${s.num}</span>
+            <h3 class="mt-2 font-display font-extrabold text-2xl sm:text-3xl text-white">${s.title}</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">${s.desc}</p>
+          </div>
+          <div class="md:col-span-5 bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
+            <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400 mb-3">Key Deliverables</div>
+            <ul class="space-y-2.5 text-sm text-slate-200">
+              ${s.bullets.map(b => `<li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-skyAccent shrink-0"></span><span>${b}</span></li>`).join('')}
+            </ul>
+          </div>
+        `;
+        processPanel.classList.remove('is-swapping');
+      }, 120);
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        renderStep(Number(btn.dataset.step));
+      });
+    });
+    renderStep(0);
+
+    // Silent Video Lightbox
+    const videoClips = {
+      vid3: {
+        title: '$117,218.96 (90d) · Top-Rated US Store',
+        sub: 'Oct 19 to Nov 18 · 31d: $34,671.00 · 7d: $8,241.68 · 0.00% defect rate · 96.31% on-time tracking',
+        src: 'assets/videos/ebay-vid-3-us-117k.mp4'
+      },
+      vid1: {
+        title: 'GBP 21,005.26 in 7 Days · Live Browser Refresh',
+        sub: '279 orders · GBP 2,673.39 today · 10.99 ROAS · 0.00% defects · 0.00% late shipment rate',
+        src: 'assets/videos/ebay-vid-1-gbp21k-7d.mp4'
+      },
+      vid4: {
+        title: '+118.7% Sales Lift & 11.40 ROAS',
+        sub: 'Oct 19 to Nov 18 · 31d: $6,420.97 · Ad sales: $1,224.43 (+409.92%) · 64 positive / 0 negative feedback',
+        src: 'assets/videos/ebay-vid-4-roas-11x.mp4'
+      },
+      vid2: {
+        title: 'UK Top-Rated Seller (+285.1% Growth)',
+        sub: 'Oct 20 to Nov 19 · 31d: £1,688.15 (+285.1%) · 90d: £3,187.81 · 6.06 ROAS · 0.00% late delivery',
+        src: 'assets/videos/ebay-vid-2-uk-285pct.mp4'
+      }
+    };
+
+    const videoModal = document.getElementById('videoModal');
+    const vmTitle = document.getElementById('vmTitle');
+    const vmSub = document.getElementById('vmSub');
+    const vmPlayer = document.getElementById('vmPlayer');
+    const vmClose = document.getElementById('vmClose');
+    const speedBtns = document.querySelectorAll('.speed-btn');
+
+    // Enforce muted state at all times
+    vmPlayer.muted = true;
+    vmPlayer.addEventListener('volumechange', () => {
+      if (!vmPlayer.muted) vmPlayer.muted = true;
+    });
+
+    function setPlaybackSpeed(rate) {
+      vmPlayer.playbackRate = rate;
+      speedBtns.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.speed) === rate)));
+    }
+
+    speedBtns.forEach(btn => {
+      btn.addEventListener('click', () => setPlaybackSpeed(Number(btn.dataset.speed)));
+    });
+
+    document.querySelectorAll('.vid-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const clip = videoClips[btn.dataset.vid];
+        if (!clip) return;
+        vmTitle.textContent = clip.title;
+        vmSub.textContent = clip.sub;
+        vmPlayer.src = clip.src;
+        vmPlayer.muted = true;
+        setPlaybackSpeed(1);
+        videoModal.classList.remove('hidden');
+        videoModal.classList.add('flex');
+        requestAnimationFrame(() => videoModal.classList.add('lb-open'));
+        document.body.style.overflow = 'hidden';
+        vmPlayer.play().catch(() => {});
+      });
+    });
+
+    function closeVideoModal() {
+      videoModal.classList.remove('lb-open');
+      setTimeout(() => {
+        vmPlayer.pause();
+        vmPlayer.removeAttribute('src');
+        vmPlayer.load();
+        videoModal.classList.add('hidden');
+        videoModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }, 200);
+    }
+
+    vmClose.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', e => {
+      if (e.target === videoModal) closeVideoModal();
+    });
+
+    // Image Lightbox with Zoom & Keyboard Close
+    const shots = {
+      proof7: {
+        title: 'US Store Scale ($91,974.32 / 90 Days)',
+        sub: 'Mar 30 to Apr 29 · Today: $658.04 · 7d: $4,549.91 · 31d: $26,615.76 · 90d: $91,974.32',
+        src: 'assets/images/ebay-proof-7-apr-91k.jpg'
+      },
+      proof3: {
+        title: 'High-Volume Fulfillment ($86,927.45 / 90 Days)',
+        sub: 'Jul 25 to Aug 24 · 2,798 shipped orders awaiting feedback · 0 cancellations · 31d: $30,933.70 (+22.1%)',
+        src: 'assets/images/ebay-proof-3-aug-86k.jpg'
+      },
+      proof2: {
+        title: 'Peak 31-Day Momentum ($33,111.03 / +139.3%)',
+        sub: 'Aug 12 to Sep 9 · 7d: $8,882.01 · 31d: $33,111.03 (+139.3%) · 90d: $56,305.62',
+        src: 'assets/images/ebay-proof-2-sep-33k.jpg'
+      },
+      proof8: {
+        title: 'Consistent Q4 Ramp ($73,596.08 / 90 Days)',
+        sub: 'Oct 18 to Oct 24 · Today: $1,184.33 · 7d: $8,145.64 · 31d: $31,754.76 (+58.1%)',
+        src: 'assets/images/ebay-proof-8-oct-73k.jpg'
+      },
+      proof4: {
+        title: 'Q4 Breakout Growth (+173.2% in 31 Days)',
+        sub: 'Nov 2 to Dec 2 · Today: $1,905.58 · 7d: $12,685.04 · 31d: $26,007.22 (+173.2%) · 90d: $38,206.22',
+        src: 'assets/images/ebay-proof-4-nov-173pct.jpg'
+      },
+      proof1: {
+        title: 'Clean Store Scaling ($43,738.57 / 90 Days)',
+        sub: 'Aug 1 to Aug 31 · 0 open cancellations · 7d: $7,041.75 · 31d: $24,290.62 (+43.3%)',
+        src: 'assets/images/ebay-proof-1-aug-24k.jpg'
+      },
+      proof6: {
+        title: 'Rapid Store Acceleration (+109.9% in 31 Days)',
+        sub: 'Nov 2 to Dec 2 · Today: $496.68 · 7d: $2,803.61 · 31d: $14,151.16 (+109.9%) · 90d: $21,412.06',
+        src: 'assets/images/ebay-proof-6-nov-109pct.jpg'
+      },
+      proof5: {
+        title: 'UK Top-Rated Seller (0.00% Defect & Late Rate)',
+        sub: 'Nov 1 to Dec 1 (UK) · Top-rated Seller · 0.00% defect rate · 0.00% late delivery · +28.9% 31d growth',
+        src: 'assets/images/ebay-proof-5-uk-toprated.jpg'
+      }
+    };
+
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbSub = document.getElementById('lbSub');
+    const lbClose = document.getElementById('lbClose');
+    const lbZoomBtn = document.getElementById('lbZoomBtn');
+    const lbZoomLabel = document.getElementById('lbZoomLabel');
+    const lbScroll = document.getElementById('lbScroll');
+    let isZoomed = false;
+
+    function resetZoom() {
+      isZoomed = false;
+      lbImg.classList.remove('max-w-none', 'w-auto');
+      lbImg.classList.add('w-full', 'max-w-2xl');
+      lbZoomLabel.textContent = 'Full Size';
+    }
+
+    document.querySelectorAll('.shot-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = shots[btn.dataset.shot];
+        if (!item) return;
+        lbTitle.textContent = item.title;
+        lbSub.textContent = item.sub;
+        lbImg.src = item.src;
+        lbImg.alt = item.title;
+        resetZoom();
+        lbScroll.scrollTop = 0;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        requestAnimationFrame(() => lightbox.classList.add('lb-open'));
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    lbZoomBtn.addEventListener('click', () => {
+      isZoomed = !isZoomed;
+      if (isZoomed) {
+        lbImg.classList.remove('w-full', 'max-w-2xl');
+        lbImg.classList.add('max-w-none', 'w-auto');
+        lbZoomLabel.textContent = 'Fit Width';
+      } else {
+        resetZoom();
+      }
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('lb-open');
+      setTimeout(() => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      }, 200);
+    }
+
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (!lightbox.classList.contains('hidden')) closeLightbox();
+        if (!videoModal.classList.contains('hidden')) closeVideoModal();
+      }
+    });
+  </script>
+</body>
+</html>
